@@ -1,14 +1,14 @@
 # Evidancer
 
-![Plate I: Multiply, 12 x 13, seen in the Scope](pictures/plate-i-multiply.png)
+[![Plate I: Multiply, 12 x 13, seen in the Scope](pictures/plate-i-multiply.png)](https://silberpunkt.github.io/evidancer/)
 
-Evidancer is a workbench and viewer for simulated optical computing.
+[Evidancer is a workbench and viewer for simulated optical computing.](https://silberpunkt.github.io/evidancer/)
 
 Its back-end is called Eviscope, an instrument for "all eyes processing, as we imagine them". It does the computational basics in the manner of eyes: cels of 256 by 256, one bit a pixel, and three moves, lay, bend and count. Every case can be checked against ordinary arithmetic, and is.
 
 ## A quick way in
 
-1. **Open it.** Serve this folder with any local web server and open `index.html`: for example `python -m http.server 8000`, then `http://localhost:8000/`. There is no build and nothing to install; nothing is fetched from anywhere.
+1. **Open it,** on the web at [silberpunkt.github.io/evidancer](https://silberpunkt.github.io/evidancer/). Or serve this folder with any local web server and open `index.html`: for example `python -m http.server 8000`, then `http://localhost:8000/`. There is no build and nothing to install; nothing is fetched from anywhere.
 2. **Press Autodemo,** at the left of the second bar. In about forty seconds it shows the basics, then two turtles walking one program, then the turtles playing Tic-Tac-Toe.
 3. **Open Help › HOWTO.** Every recipe there has a Show Me button that does it, in the room, while you watch.
 4. **Open Scope › Plate I.** Click any pane of the stack to lift it out, and watch the count change. Click it again to lay it back.
